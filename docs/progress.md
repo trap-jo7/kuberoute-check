@@ -40,3 +40,4 @@
 
 - **Ran in Codex**. Recomputed all four medians from the raw CSV and added the verified examples, benchmark, traffic path, and cleanup instructions to the README.
 - **Proposed**. Verify the candidate from a fresh checkout on the Mac, then push to the verified `trap-jo7/kuberoute-check` remote and confirm the published revision.
+- **Ran in Codex**. A fresh local clone passed `make test`, `go vet ./...`, and shell syntax checks. `make lab-up` stopped when kind was denied access to the Docker socket. `git ls-remote origin` failed because this shell could not resolve github.com. Live fresh-checkout verification and publication remain pending.
